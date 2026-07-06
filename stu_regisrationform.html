@@ -1,0 +1,206 @@
+<!--
+<!DOCTYPE html>
+<html>
+    <body>
+<form>
+    <h1>student registration</h1>
+    <label for="name">name</label>
+    <input
+    type="text"
+    id="name/"><br>
+    <input
+    type="email"
+    id="email"
+    /><br><br>
+    <label for="date">DOB</label>
+    <input
+    type="date"
+    id="date"
+    />
+    <label>gender</label>
+    <input
+     name="gender"
+     type="radio"
+     />male
+    <input 
+    name="gender"
+    type="radio"
+    />female
+    <input 
+    name="gender"
+    type="radio"
+    />others
+    <br><br>
+    <label>
+    for
+
+    -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: auto;
+            background: #fff;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        .row {
+            display: flex;
+            gap: 15px;
+        }
+
+        .row .form-group {
+            flex: 1;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 12px;
+            background-color: #28a745;
+            color white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .submit-btn:hover {
+            background-color: #218838;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Student Registration Form</h2>
+
+    <form action="#" method="post">
+
+        <div class="form-group">
+            <label for="fullname">Full Name</label>
+            <input type="text" id="fullname" name="fullname" required>
+        </div>
+
+        <div class="row">
+            <div class="form-group">
+                <label for="dob">Date of Birth</label>
+                <input type="date" id="dob" name="dob" required>
+            </div>
+
+            <div class="form-group">
+                <label for="gender">Gender</label>
+                <select id="gender" name="gender" required>
+                    <option value="">Select</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="form-group">
+                <label for="studentid">Student ID</label>
+                <input type="text" id="studentid" name="studentid">
+            </div>
+
+            <div class="form-group">
+                <label for="grade">Grade/Class</label>
+                <input type="text" id="grade" name="grade">
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="address">Address</label>
+            <textarea id="address" name="address" rows="3"></textarea>
+        </div>
+
+        <div class="row">
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone">
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email">
+            </div>
+        </div>
+
+        <h3>Parent / Guardian Information</h3>
+
+        <div class="form-group">
+            <label for="parentname">Parent/Guardian Name</label>
+            <input type="text" id="parentname" name="parentname">
+        </div>
+
+        <div class="row">
+            <div class="form-group">
+                <label for="parentphone">Phone Number</label>
+                <input type="tel" id="parentphone" name="parentphone">
+            </div>
+
+            <div class="form-group">
+                <label for="parentemail">Email Address</label>
+                <input type="email" id="parentemail" name="parentemail">
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="medical">Medical Conditions / Allergies</label>
+            <textarea id="medical" name="medical" rows="3"></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn">
+            Register Student
+        </button>
+
+    </form>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,38 @@
+h1{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 40px;
+}
+p{
+    /*controls thickness*/
+    font-weight:  900;
+    /*
+    100 - thin
+    300 - light
+    400 - normal
+    700 - bold
+    900 - extra bold */
+    font-style: italic;
+
+}
+p{
+    font-style: italic;
+    font-weight: bold;
+    font-size: 20x;
+    font-family: Arial, Helvetica, sans-serif;
+}
+/*short hand font property */
+p{
+    font:italic bold 20px arial
+
+}
+
+.container{
+    width: 300px;
+    height: 200px;
+    padding: 30px;
+    margin: 100px  40px 30px ;
+    border: solid;
+    text-align: justify;
+    background-color: aqua;
+
+}

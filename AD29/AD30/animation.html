@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title> Animation</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: #f0f0f0;
+            margin: 0;
+        }
+
+        .ball {
+            width: 80px;
+            height: 80px;
+            background: #ff5722;
+            border-radius: 50%;
+            animation: bounce 1s infinite ease-in-out;
+        }
+
+        @keyframes pulse {
+  0% { background: blue; }
+  100% { background: green; }
+}
+    </style>
+</head>
+<body>
+    <div class="ball"></div>
+</body>
+</html>
+
+
+
+
+@keyframes
+   |
+animation name
+   |
+animation duration
+   |
+animation runs
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body{
+    margin:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:#111;
+}
+
+.cube{
+    position:relative;
+    width:150px;
+    height:150px;
+    transform-style:preserve-3d;
+    animation:rotate 6s linear infinite;
+}
+
+.face{
+    position:absolute;
+    width:150px;
+    height:150px;
+    opacity:0.9;
+    border:2px solid #fff;
+}
+
+/* Change these colors */
+.front  { background:#ff4d4d; transform:translateZ(75px); }
+.back   { background:#4d79ff; transform:rotateY(180deg) translateZ(75px); }
+.right  { background:#4dff88; transform:rotateY(90deg) translateZ(75px); }
+.left   { background:#ffcc00; transform:rotateY(-90deg) translateZ(75px); }
+.top    { background:#cc66ff; transform:rotateX(90deg) translateZ(75px); }
+.bottom { background:#00e6e6; transform:rotateX(-90deg) translateZ(75px); }
+
+@keyframes rotate{
+    from{ transform:rotateX(0deg) rotateY(0deg); }
+    to{ transform:rotateX(360deg) rotateY(360deg); }
+}
+</style>
+</head>
+<body>
+
+<div class="cube">
+    <div class="face front"></div>
+    <div class="face back"></div>
+    <div class="face right"></div>
+    <div class="face left"></div>
+    <div class="face top"></div>
+    <div class="face bottom"></div>
+</div>
+
+</body>
+</html>
+
+
+
+
+<!--
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.box{
+    width:100px;
+    height:100px;
+    background:red;
+    position:relative;
+    animation: moveColor 4s infinite;
+}
+
+@keyframes moveColor{
+    0%{
+        left:0px;
+        background:red;
+    }
+
+    25%{
+        left:100px;
+        background:blue;
+    }
+
+    50%{
+        left:200px;
+        background:green;
+    }
+
+    75%{
+        left:300px;
+        background:yellow;
+    }
+
+    100%{
+        left:400px;
+        background:purple;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="box"></div>
+
+</body>
+</html>
+
+
+
+/*
+mobile: 576px
+tablet: 768px
+Laptop: 992px
+desktop: 1200px
+*/
+
+img{
+    /* overflow */
+    width:500px;
+}
+/* solution */
+img{
+    max-width: 100%;
+    height:auto;
+}
+:root{
+    --primary-color:blue #2563eb;
+}
+
+
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+/* Variables Declaration */
+:root {
+  --primary-color: #3498db;
+  --secondary-color: #2ecc71;
+  --text-color: white;
+  --padding: 10px;
+}
+
+/* Using Variables */
+.btn {
+  background-color: var(--primary-color);
+  color: var(--text-color);
+  padding: var(--padding);
+  border: none;
+  border-radius: 5px;
+}
+
+.card {
+  background-color: var(--secondary-color);
+  color: var(--text-color);
+  padding: var(--padding);
+  margin-top: 10px;
+}
+</style>
+</head>
+<body>
+
+<button class="btn">Click Me</button>
+
+<div class="card">
+  This is a card
+</div>
+
+</body>
+</html>
+
+
+
+
+task 3:restaurant landing page
+requirements
+design a restaurant homepage
+sections
+header
+navigation
+restaurant intrudunction
+menu table
+special offers
+reservation form
+
+-->
+

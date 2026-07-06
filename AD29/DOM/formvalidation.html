@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id = "loginform">
+        <input
+        type="email"
+        placeholder="email"
+        id = "email"
+    
+    />
+
+        <input
+        type="text"
+        placeholder="enter username"
+        id = "username"
+    
+    />
+    <input type = "password"
+    placeholder="enter the password"
+    id = "password"
+    /><br><br>
+        <input
+
+    <button>
+        login
+    </button>
+    </form>
+    <script>
+        //select the elements
+        let form = document.getElementById("loginform");
+        let email = document.getElementById("email");
+        let age = document.getElementById("age");
+        form.addEventListener("submit",function(event){
+            event.preventDefault();
+            let username = document.getElementById("username").value;
+            let password = document.getElementById("password").value;
+            let email = document.getElementById("email").value;
+            let age = document.getElementById("age").value;
+
+
+             //email validation
+            if(!email)
+
+
+
+            //input validation
+            if(username =="" || password==""){
+                alert("username required")
+                return;
+            };
+
+
+            //password validation
+            if(password.length<8){
+                alert("password should be 8 characters")
+                return;
+            };
+
+
+            //number validation
+            if(age < 18){
+                alert("age should 18 or above");
+                return;
+            };
+            alert("login successful")
+            console.log(email)
+            console.log(username)
+            console.log(password)
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>light swither application</title>
+</head>
+<body
+    <h1 id="heading">theme swither</h1>
+    <p>this text will change color with theme</p>
+    <button onclick="darkmode()">dark mode</button>
+    <button onclick="lightmode()">light mode</button>
+    <script>
+        function darkmode(){
+            document.body.style.backgroundColor ="black";
+            document.body.style.Color ="white";
+            document.getElementById("heading").style.color = "cyan" ;
+
+        };
+        function lightmode(){
+            document.body.style.backgroundColor ="white";
+            document.body.style.Color ="black";
+            document.getElementById("heading").style.color = "cyan" ;
+
+        };
+    </script>
+    
+</body>
+</html>

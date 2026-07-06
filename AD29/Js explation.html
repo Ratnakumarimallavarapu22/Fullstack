@@ -1,0 +1,144 @@
+<!--
+js is a high level dynamic programming language
+used to make web page interactive or responsive
+HTML ->structure
+CSS ->styling
+JS ->functionality
+execution flow:
+               source code
+                    |
+                interpreter
+                    |
+                machine executes one 
+                line at a time with JIT(justime time compiler)
+                    |
+                machine code
+                    |
+
+JIT:is a technique where code is compiled  
+into machine code while the program is running
+-> instead of compiling everything before
+                
+JIT compiler:identifies frequently executed code
+("HOT code")
+it compiles that code into optimized machine code
+
+java script(v8 engine in chrome and node js)
+java -- jvm
+how js works in browser:
+HTML FILE
+    |
+Browser
+    |
+HTML parser
+    |
+DOM created
+    |
+Javascript engine(js)
+    |
+  Page
+    
+-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS explanation</title>
+</head>
+<body>
+    <h1>welcome to chalapathi</h1>
+    <!--<button>click me</button> -->
+    
+    <script>
+        //variables:
+        //var,let,const --> keywords
+        var account_num = 12345667;
+        let a = 10;
+        let b = 20;
+        console.log(a);
+        console.log(b);
+        
+        const year = 2006;
+        const pi = 3.14;
+        console.log(pi);
+        //let year = 2006;
+        //let a = 20;
+        var account_num = 722889675;
+        console.log(account_num)
+        var first_name = "ratna"
+        //data types:
+        //1.string
+        let name ="ratna"
+        console.log(typeof name)
+        //2.number
+        let num = 20;
+        console.log(typeof num)
+        //3.boolean:
+        let isstudent = true;
+        console.log(typeof isstudent)
+        //4.undefined:
+        let salary;
+        console.log(typeof salary)
+        //5.Null
+        let data = null;
+        console.log(typeof data)
+        //6.object
+        let student ={
+            name:"ratna",
+            rollnumber:5
+        };
+        console.log(typeof student)
+        //operators:
+        let x = 5;
+        let y = 4;
+        console.log(x+y)
+        //assignment operators:
+        let d = 5;
+        d +=5
+        console.log(d)
+        //compare operators:
+        //<,>.... 
+        // ===Strictly equal to
+        console.log(x == y)
+        //logical operators:
+        //&&, |,!
+        //console.log(alert("Welcome to fullstack"));
+        //prompt:
+        //let number = prompt("enter the number:")
+        //console.log(number)
+
+        //let result = confirm("are you sure?")
+        //console.log(result)
+        //template literal
+        let myname = "ratna"
+        console.log("hello"+ myname);
+        console.log(`hello ${myname}`);
+
+        //TASK:take two numbers from user 
+        //perform addition,sub,mul,div
+        //make sure to use template literals
+
+        let num1 = Number(prompt("Enter first number:10"));
+let num2 = Number(prompt("Enter second number:5"));
+
+let addition = 4 + 4;
+let subtraction = 7 - 5;
+let multiplication = 5 * 3;
+let division = num2 !== 0 ? 4 / 3 : "Cannot divide by zero";
+
+console.log(`Addition of ${num1} and ${num2} = ${addition}`);
+console.log(`Subtraction of ${num1} and ${num2} = ${subtraction}`);
+console.log(`Multiplication of ${num1} and ${num2} = ${multiplication}`);
+console.log(`Division of ${num1} and ${num2} = ${division}`);
+
+
+
+
+
+    </script>
+
+</body>
+</html>

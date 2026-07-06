@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Portfolio</title>
+    <style>
+        :root {
+            --primary-color: #4CAF50;
+            --secondary-color: #ff9800;
+            --text-color: #333;
+            --bg-color: #f4f4f4;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: var(--bg-color);
+            color: var(--text-color);
+        }
+
+        header {
+            background-color: var(--primary-color);
+            
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+            color: white;
+            text-align: center;
+            padding: 60px;
+        }
+
+        nav {
+            background: #222;
+            padding: 15px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav ul li {
+            margin: 10px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: var(--secondary-color);
+            font-size: 20px;
+        }
+
+        section {
+            background: white;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .skills li {
+            display: inline-block;
+            background: var(--primary-color);
+            color: white;
+            padding: 10px;
+            margin: 10px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .skills li:hover {
+            transform: scale(1.1) rotate(5deg);
+        }
+
+        .project {
+            background: #ddd;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .project:hover {
+            transform: translateY(-10px);
+        }
+
+        @keyframes fadeIn {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+
+        @keyframes slideIn {
+            from {transform: translateX(-100px);}
+            to {transform: translateX(0);}
+        }
+
+        @keyframes bounce {
+            0%, 100% {transform: translateY(0);}
+            50% {transform: translateY(-10px);}
+        }
+
+        .fade {
+            animation: fadeIn 2s;
+        }
+
+        .slide {
+            animation: slideIn 2s;
+        }
+
+        .bounce {
+            animation: bounce 2s infinite;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+        @media (min-width: 769px) and (max-width: 1024px) {
+            body {
+                font-size: 18px;
+            }
+        }
+
+        @media (min-width: 1025px) {
+            body {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>RATNAKUMARI</h1>
+    <P>CSE student</P>
+    <p>Welcome to My Personal Website</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Me</a></li>
+        <li><a href="#">Education</a></li>
+        <li><a href="#">Skills</a></li>
+        <li><a href="#">Projects</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="fade">
+    <h2>About Me</h2>
+    <p>Hello! I am a student passionate about web development.</p>
+</section>
+
+<section class="slide">
+    <h2>Skills</h2>
+    <ul class="skills">
+        <li>HTML</li><br>
+        <li>CSS</li><br>
+        <li>Python</li><br>
+        
+    </ul>
+</section>
+
+<section class="bounce">
+    <h2>Projects</h2>
+    <div class="project">student attence in python project</div>
+    <div class="project">hospital details</div>
+</section>
+
+<section>
+    <h2>Contact</h2>
+    <p>Email: ratnakumari@gmail.com</p>
+</section>
+
+<footer>
